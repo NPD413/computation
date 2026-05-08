@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 n=int(input())
 total=0
 for i in range(n):
@@ -13,3 +14,13 @@ if total>1000:
 
 final_price=total-max(d1,d2)
 print(int(final_price))
+=======
+n,m=map(int,input("enter n,m: ").split())
+n=list(map(int,input("enter the elements:").split()))
+sum=0
+for i in n:
+    sum+=i
+    c=sum%m
+print(c)
+
+>>>>>>> 5e4570f769d7c13e245f597f62fbdc7bde312d12
