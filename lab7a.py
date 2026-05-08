@@ -1,4 +1,13 @@
-n=int(input("enter the number of finishing times: "))
+"""n=int(input("enter the number of finishing times: "))
 d=list(map(int,input("finishing values:").split()))
 for i in d:
+    print(i,end=" ")"""
+
+
+
+
+
+n=int(input())
+arr=list(map(int,input().split()))  
+for i in arr:
     print(i,end=" ")
